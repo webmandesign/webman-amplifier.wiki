@@ -8,3 +8,6 @@ Shortcodes
 
 ```
 [wm_shortcode param="" /]
+```
+
+[&uarr; Back to top](#)
