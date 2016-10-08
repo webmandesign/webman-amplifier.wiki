@@ -1,3 +1,3 @@
 Welcome to the webman-amplifier wiki!
 
-> [**Shortcodes**](./shortcodes)
+1. [**Shortcodes**](./shortcodes)
