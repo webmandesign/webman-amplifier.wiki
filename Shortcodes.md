@@ -1,10 +1,10 @@
 ## Table of contents:
 
-* [Shortcode Name](#shortcode-name)
+* [Name Shortcode](#name-shortcode)
 
 ## Shortcodes:
 
-### `name` shortcode
+### Name shortcode
 
 ```
 [wm_name param="" /]
