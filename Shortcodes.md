@@ -1,6 +1,6 @@
 Table of contents:
 
-* [[Shortcode Name]]
+* [Shortcode Name](#shortcode-name)
 
 Shortcodes
 
