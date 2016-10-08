@@ -1,13 +1,13 @@
-Table of contents:
+## Table of contents:
 
 * [Shortcode Name](#shortcode-name)
 
-Shortcodes
+## Shortcodes:
 
-## Shortcode Name
+### Shortcode Name
 
 ```
 [wm_shortcode param="" /]
 ```
 
-[&uarr; Back to top](#)
+[*&uarr; Back to top*](#table-of-contents)
