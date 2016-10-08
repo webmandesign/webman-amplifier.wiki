@@ -1,1 +1,2 @@
-&emsp; Download the plugin at [WordPress plugins repository](https://wordpress.org/plugins/webman-amplifier/)
+&emsp; Download the plugin at [WordPress plugins repository](https://wordpress.org/plugins/webman-amplifier/).
+&emsp; Please help [translate the plugin](https://translate.wordpress.org/projects/wp-plugins/webman-amplifier) to your language. Thank you!
