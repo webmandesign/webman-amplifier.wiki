@@ -1,2 +1,2 @@
 &mdash;&ensp;Download the plugin at [WordPress plugins repository](https://wordpress.org/plugins/webman-amplifier/) or directly via your WordPress dashboard.  
-&mdash;&ensp;Please help [translate the plugin](https://translate.wordpress.org/projects/wp-plugins/webman-amplifier) to your language. Thank you!
+&mdash;&ensp;Please help to [translate the plugin](https://translate.wordpress.org/projects/wp-plugins/webman-amplifier) to your language. Thank you!
