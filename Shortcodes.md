@@ -10,4 +10,4 @@
 [wm_shortcode param="" /]
 ```
 
-[*&uarr; Back to top*](#table-of-contents)
+[&uarr; *Back to top*](#table-of-contents)
