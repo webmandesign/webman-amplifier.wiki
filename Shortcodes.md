@@ -4,10 +4,10 @@
 
 ## Shortcodes:
 
-### Shortcode Name
+### `name` shortcode
 
 ```
-[wm_shortcode param="" /]
+[wm_name param="" /]
 ```
 
 [&uarr; *Back to top*](#table-of-contents)
