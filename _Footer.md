@@ -1,0 +1,1 @@
+&emsp; Download the plugin at [WordPress plugins repository](https://wordpress.org/plugins/webman-amplifier/)
