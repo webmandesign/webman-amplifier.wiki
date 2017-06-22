@@ -12,9 +12,9 @@ Use both shortcodes to create a full accordion element, such as:
 
 ```
 [wm_accordion active="0" mode="accordion" filter="1"]
-[wm_item title="First section" tags="Topic one" icon="" heading_tag=""]Section text here.[/wm_item]
-[wm_item title="Second section" tags="Topic two" icon="" heading_tag=""]Section text here.[/wm_item]
-[wm_item title="Last section" tags="Topic one" icon="" heading_tag=""]Section text here.[/wm_item]
+[wm_item title="First section" tags="Topic one"]Section text here.[/wm_item]
+[wm_item title="Second section" tags="Topic two"]Section text here.[/wm_item]
+[wm_item title="Last section" tags="Topic one"]Section text here.[/wm_item]
 [/wm_accordion]
 ```
 
