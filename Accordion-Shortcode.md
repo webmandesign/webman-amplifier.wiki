@@ -24,14 +24,14 @@ Add as many `item` sub-shortcodes as you need.
 
 ## Parameters
 
+_Please note that **you can omit parameters with empty values** when writing the shortcode._ 
+
 | Parameter | Type | Value&nbsp;example&emsp;&emsp;&emsp; | Description |
 |---|---|---|---|
 | `active` | [_integer_](http://php.net/manual/en/language.types.integer.php) | `0`, `1`, `2`,&hellip; | Order number of the accordion item (section) to be opened by default. For example, `0` stands for all items closed, `1` stands for first section opened, and so on. |
 | `class` | [_string_](http://php.net/manual/en/language.types.string.php) | `my-class` | Adds custom [CSS class](https://www.w3schools.com/cssref/sel_class.asp) onto shortcode wrapper. |
 | `filter` | [_boolean_](http://php.net/manual/en/language.types.boolean.php) | `0` (false) or `1` (true) | Enables or disables the accordion items filter. Please note that you need to set tags for the items for filter to display. |
 | `mode` | _predefined_ | `accordion` or `toggle` | Sets the shortcode mode: whether to display accordion, or toggles. |
-
-_Please note that **you can omit parameters with empty values** when writing the shortcode._ 
 
 <br>
 
