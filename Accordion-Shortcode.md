@@ -1,6 +1,6 @@
 ## Info
 
-Displays accordion (only 1 section can be opened at time) or toggles (multiple sections can be opened).  
+Displays **accordion** (only 1 section can be opened at time) or **toggles** (multiple sections can be opened).  
 It is also possible to display sections filter created from the accordion items (sections) tags.
 
 <br>
