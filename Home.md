@@ -2,7 +2,7 @@ Welcome to the [**WebMan Amplifier** plugin](https://wordpress.org/plugins/webma
 
 ## Shortcodes
 
-* What are shortcodes and how to use them?
+* [What are shortcodes and how to use them?](/webmandesign/webman-amplifier/wiki/Shortcodes)
 
 _(Please note that your theme might not support or require all the shortcodes below.)_
 
