@@ -1,6 +1,6 @@
 ## Shortcodes:
 
-* Accordion
+* [Accordion](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
 * Button
 * Call To Action
 * Content Module
@@ -12,6 +12,7 @@
 * Posts
 * Tabs
 * Testimonials
+* [Toggle](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
 
 ### Deprecated:
 
