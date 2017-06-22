@@ -25,7 +25,7 @@ _Please note that **you can omit parameters with empty values** when writing the
 | `button_text` | [_string_](http://php.net/manual/en/language.types.string.php) | `Contact us!` | A text label of the button. |
 | `button_url` | [_string_](http://php.net/manual/en/language.types.string.php) | `https://www.google.com` | Any valid URL for the button link. Default is `#`. |
 | `caption` | [_string_](http://php.net/manual/en/language.types.string.php) | `My caption here` | Sets the custom call to action caption, a heading. |
-| `class` | [_string_](http://php.net/manual/en/language.types.string.php) | `my-class` | Adds custom [CSS class](https://www.w3schools.com/cssref/sel_class.asp) onto shortcode wrapper. |
+| `class` | [_string_](http://php.net/manual/en/language.types.string.php) | `my-class` | Adds a custom [CSS class(es)](https://www.w3schools.com/cssref/sel_class.asp) onto shortcode wrapper. |
 | `heading_tag` | _predefined_  | `h2`, `h3`, `h4`, `h5` or `h6` | Sets the caption [HTML heading tag](https://www.w3schools.com/tags/tag_hn.asp) for headings cascade control (for better [accessibility](https://codex.wordpress.org/Accessibility)). |
 
 <br>
