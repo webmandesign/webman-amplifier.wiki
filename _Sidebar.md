@@ -1,4 +1,4 @@
-**Shortcodes**:
+## Shortcodes:
 
 * Accordion
 * Button
