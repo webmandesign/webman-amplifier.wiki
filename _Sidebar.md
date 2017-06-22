@@ -11,7 +11,7 @@
 * [Meta](/webmandesign/webman-amplifier/wiki/Meta-Shortcode)
 * [Posts](/webmandesign/webman-amplifier/wiki/Posts-Shortcode)
 * [Tabs](/webmandesign/webman-amplifier/wiki/Tabs-Shortcode)
-* [Testimonials](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
+* [Testimonials](/webmandesign/webman-amplifier/wiki/Testimonials-Shortcode)
 * [Toggle](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
 
 ### Deprecated:
