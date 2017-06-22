@@ -6,18 +6,19 @@ Welcome to the [**WebMan Amplifier** plugin](https://wordpress.org/plugins/webma
 
 _(Please note that your theme might not support or require all the shortcodes below.)_
 
-* Accordion
-* Button
-* Call To Action
-* Content Module
-* Divider
-* Item
-* Last Update
-* Message
-* Meta
-* Posts
-* Tabs
-* Testimonials
+* [Accordion](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
+* [Button](/webmandesign/webman-amplifier/wiki/Button-Shortcode)
+* [Call To Action](/webmandesign/webman-amplifier/wiki/Call-To-Action-Shortcode)
+* [Content Module](/webmandesign/webman-amplifier/wiki/Content-Module-Shortcode)
+* [Divider](/webmandesign/webman-amplifier/wiki/Divider-Shortcode)
+* [Item](/webmandesign/webman-amplifier/wiki/Item-Shortcode)
+* [Last Update](/webmandesign/webman-amplifier/wiki/Last-Update-Shortcode)
+* [Message](/webmandesign/webman-amplifier/wiki/Message-Shortcode)
+* [Meta](/webmandesign/webman-amplifier/wiki/Meta-Shortcode)
+* [Posts](/webmandesign/webman-amplifier/wiki/Posts-Shortcode)
+* [Tabs](/webmandesign/webman-amplifier/wiki/Tabs-Shortcode)
+* [Testimonials](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
+* [Toggle](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
 
 ### _**Deprecated**_ shortcodes:
 
