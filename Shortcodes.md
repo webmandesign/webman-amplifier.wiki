@@ -1,3 +1,7 @@
+**WebMan Amplifier** plugin provides several useful and well though-out shortcodes. Please read below for more details on what shortcodes actually are, how to display them easily and the list of provided shortcodes with their explanation.
+
+<br>
+
 ## What are shortcodes?
 
 Shortcode is basically _a command_ you place into a page, post or "Text" widget content that will display a special element(s) that would be otherwise too complicated to display.
@@ -7,6 +11,14 @@ WordPress contains couple of shortcodes out of the box and one of them is a [`[g
 <br>
 
 ## How to easily set shortcodes?
+
+### Page builder integration
+
+If you are using [**Beaver Builder** page builder](https://www.wpbeaverbuilder.com/?fla=67) plugin, you are in luck :) All the shortcodes are actually directly integrated into the page builder, so you can just drag and drop them anywhere into your pages or posts and tweak their settings easily. You actually won't even know you are using shortcodes :)
+
+If you are not using **Beaver Builder**, then you will need to use integrated Shortcode Generator.
+
+### Shortcode Generator
 
 **WebMan Amplifier** plugin contains a convenient, WordPress-post-editor-integrated **Shortcode Generator**.
 
