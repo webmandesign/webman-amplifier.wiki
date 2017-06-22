@@ -3,13 +3,11 @@
 * Accordion
 * Button
 * Call To Action
-* Column
 * Content Module
 * Countdown Timer
 * Divider
 * Dropcap
 * Icon
-* Image
 * Item
 * Last Update
 * List
@@ -21,13 +19,19 @@
 * Price
 * Pricing Table
 * Progress
-* Row
 * Search Form
 * Separator Heading
 * Slideshow
 * Table
 * Tabs
 * Testimonials
+* Widget Area
+
+---
+
+* Audio
+* Column
+* Image
+* Row
 * Text Block
 * Video
-* Widget Area
