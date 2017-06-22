@@ -7,7 +7,7 @@ It is also possible to display sections filter created from the accordion items 
 
 ## Example
 
-This shortcode is a wrapper for an additional `item` shortcode and requires it to work properly.  
+This shortcode is a wrapper for an additional [`item` child shortcode](/webmandesign/webman-amplifier/wiki/Item-Shortcode) and requires it to work properly.  
 Use both shortcodes to create a full accordion element, such as:
 
 ```
