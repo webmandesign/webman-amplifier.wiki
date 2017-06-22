@@ -1,2 +1,3 @@
 &mdash;&ensp;Download the plugin at [WordPress plugins repository](https://wordpress.org/plugins/webman-amplifier/) or directly via your WordPress dashboard.  
+&mdash;&ensp;Get a compatible theme at [**WebManDesign.eu**](https://www.webmandesign.eu/).  
 &mdash;&ensp;Please help us [translate the plugin](https://translate.wordpress.org/projects/wp-plugins/webman-amplifier) into your language. Thank you! :)
