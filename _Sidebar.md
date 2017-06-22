@@ -4,17 +4,23 @@
 * Button
 * Call To Action
 * Content Module
-* Countdown Timer
 * Divider
-* Dropcap
-* Icon
 * Item
 * Last Update
-* List
-* Marker
 * Message
 * Meta
 * Posts
+* Tabs
+* Testimonials
+
+### Deprecated Shortcodes:
+
+* Audio
+* Countdown Timer
+* Dropcap
+* Icon
+* List
+* Marker
 * Pre
 * Price
 * Pricing Table
@@ -23,15 +29,12 @@
 * Separator Heading
 * Slideshow
 * Table
-* Tabs
-* Testimonials
+* Video
 * Widget Area
 
----
+### Visual Composer Shortcodes:
 
-* Audio
 * Column
 * Image
 * Row
 * Text Block
-* Video
