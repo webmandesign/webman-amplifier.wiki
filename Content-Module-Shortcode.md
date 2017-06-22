@@ -27,7 +27,7 @@ _Please note that **you can omit parameters with empty values** when writing the
 
 | Parameter | Type | Value&nbsp;example&emsp;&emsp;&emsp; | Description |
 |---|---|---|---|
-| `class` | [_string_](http://php.net/manual/en/language.types.string.php) | `my-class` | Adds custom [CSS class](https://www.w3schools.com/cssref/sel_class.asp) onto shortcode wrapper. |
+| `class` | [_string_](http://php.net/manual/en/language.types.string.php) | `my-class` | Adds a custom [CSS class(es)](https://www.w3schools.com/cssref/sel_class.asp) onto shortcode wrapper. |
 | `columns` | _predefined_ | `1`, `2`, `3`, `4`, `5` or `6` | Number of columns items are displayed in. This parameter is irrelevant when displaying a single specific item. |
 | `count` | [_integer_](http://php.net/manual/en/language.types.integer.php) | `6` | Number of items to display. This parameter is irrelevant when displaying a single specific item. From performance perspective it is not recommended to use a value of `-1` to display all items, instead use `50`, for example. |
 | `filter` | [_boolean_](http://php.net/manual/en/language.types.boolean.php) | `0` (false) or `1` (true) | Whether to display a filter from content module tags. |
