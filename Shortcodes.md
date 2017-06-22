@@ -1,18 +1,22 @@
 ## What are shortcodes?
 
-Shortcodes are basically a commands you place into a page, post or "Text" widget content that will display content elements that are not possible (or would be too complicated) to create otherwise.
+Shortcode is basically _a command_ you place into a page, post or "Text" widget content that will display a special element(s) that would be otherwise too complicated to display.
 
-WordPress contains couple of shortcodes out of the box and one of them is a `[gallery]` shortcode. You can [read more on shortcodes in WordPress codex](http://codex.wordpress.org/Shortcode_API).
+WordPress contains couple of shortcodes out of the box and one of them is a [`[gallery]` shortcode](https://codex.wordpress.org/Gallery_Shortcode). You can [read more on shortcodes in WordPress codex](http://codex.wordpress.org/Shortcode_API).
+
+<br>
 
 ## How to easily set shortcodes?
 
-WebMan Amplifier plugin contains a convenient, WordPress post editor integrated **Shortcode Generator**. Simply click the `[S]` button in the post content editor, select a shortcode from dropdown and it will be inserted into the post content on the current cursor position. Then just tweak the shortcode parameters there.
+**WebMan Amplifier** plugin contains a convenient, WordPress-post-editor-integrated **Shortcode Generator**.
 
-Preview of using **Shortcode Generator**:
+Simply click the `[S]` button in the post content editor, select a shortcode from dropdown and it will be inserted into the post content on the current cursor position. Then just tweak the shortcode parameters to your needs (for reference of shortcode parameters please see the list of shortcodes below).
+
+Preview of **Shortcode Generator** in action:
 
 ![Using Shortcode Generator to insert a shortcode into the post content](http://easycaptures.com/fs/uploaded/1073/5682142451.png)
 
-
+<br>
 
 ## List of shortcodes provided by WebMan Amplifier plugin:
 
