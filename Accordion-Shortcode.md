@@ -24,7 +24,7 @@ Section text here.
 [/wm_accordion]
 ```
 
-Add as many `item` sub-shortcodes as you need.
+Add as many `item` sub-shortcodes as you need. Each item represents an accordion section.
 
 <br>
 
