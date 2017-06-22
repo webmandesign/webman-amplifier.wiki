@@ -24,7 +24,7 @@ Add as many `item` sub-shortcodes as you need.
 
 ## Parameters
 
-| Parameter&emsp;&emsp; | Type&emsp;&emsp; | Value&nbsp;example&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Description |
+| Parameter | Type | Value&nbsp;example&emsp;&emsp;&emsp; | Description |
 |---|---|---|---|
 | `active` | [_integer_](http://php.net/manual/en/language.types.integer.php) | `0`, `1`, `2`,&hellip; | Order number of the accordion item (section) to be opened by default. For example, `0` stands for all items closed, `1` stands for first section opened, and so on. |
 | `class` | [_string_](http://php.net/manual/en/language.types.string.php) | `my-class` | Adds custom [CSS class](https://www.w3schools.com/cssref/sel_class.asp) onto shortcode wrapper. |
