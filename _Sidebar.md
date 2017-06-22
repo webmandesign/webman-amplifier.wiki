@@ -8,7 +8,6 @@
 * [Item](/webmandesign/webman-amplifier/wiki/Item-Shortcode)
 * [Last Update](/webmandesign/webman-amplifier/wiki/Last-Update-Shortcode)
 * [Message](/webmandesign/webman-amplifier/wiki/Message-Shortcode)
-* [Meta](/webmandesign/webman-amplifier/wiki/Meta-Shortcode)
 * [Posts](/webmandesign/webman-amplifier/wiki/Posts-Shortcode)
 * [Tabs](/webmandesign/webman-amplifier/wiki/Tabs-Shortcode)
 * [Testimonials](/webmandesign/webman-amplifier/wiki/Testimonials-Shortcode)
