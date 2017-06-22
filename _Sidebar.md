@@ -1,4 +1,4 @@
-## Shortcodes:
+## [Shortcodes](/webmandesign/webman-amplifier/wiki/Shortcodes):
 
 * [Accordion](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
 * [Button](/webmandesign/webman-amplifier/wiki/Button-Shortcode)
