@@ -13,7 +13,7 @@
 * Tabs
 * Testimonials
 
-### Deprecated Shortcodes:
+### Deprecated:
 
 * Audio
 * Countdown Timer
@@ -32,7 +32,7 @@
 * Video
 * Widget Area
 
-### Visual Composer Shortcodes:
+### Visual Composer related:
 
 * Column
 * Image
