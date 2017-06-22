@@ -5,7 +5,7 @@ Welcome to the [**WebMan Amplifier** plugin](https://wordpress.org/plugins/webma
 * [**Icons**](/webmandesign/webman-amplifier/wiki/Icons-Font)  
   How to use and set a custom icons pack.
 * [**Shortcodes**](/webmandesign/webman-amplifier/wiki/Shortcodes)  
-  And page builder elements.
+  And page builder elements. [_Read more &raquo;_](/webmandesign/webman-amplifier/wiki/Shortcodes)
 * [**Widgets**](/webmandesign/webman-amplifier/wiki/Widgets)  
   How to use custom widgets provided by the plugin.
 
