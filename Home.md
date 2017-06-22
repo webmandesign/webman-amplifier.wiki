@@ -10,17 +10,23 @@ _(Please note that your theme might not support or require all the shortcodes be
 * Button
 * Call To Action
 * Content Module
-* Countdown Timer
 * Divider
-* Dropcap
-* Icon
 * Item
 * Last Update
-* List
-* Marker
 * Message
 * Meta
 * Posts
+* Tabs
+* Testimonials
+
+### _**Deprecated**_ shortcodes:
+
+* Audio
+* Countdown Timer
+* Dropcap
+* Icon
+* List
+* Marker
 * Pre
 * Price
 * Pricing Table
@@ -29,16 +35,12 @@ _(Please note that your theme might not support or require all the shortcodes be
 * Separator Heading
 * Slideshow
 * Table
-* Tabs
-* Testimonials
+* Video
 * Widget Area
 
-Additional **Visual Composer only** shortcodes:
+### Additional _**Visual Composer**_ only related shortcodes:
 
-* Audio
 * Column
 * Image
 * Row
 * Text Block
-* Video
-
