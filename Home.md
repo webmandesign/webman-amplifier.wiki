@@ -8,6 +8,8 @@ Welcome to the [**WebMan Amplifier** plugin](https://wordpress.org/plugins/webma
   And page builder elements. [_Read more &raquo;_](/webmandesign/webman-amplifier/wiki/Shortcodes)
 * [**Widgets**](/webmandesign/webman-amplifier/wiki/Widgets)  
   How to use custom widgets provided by the plugin.
+* [**Localization**](https://translate.wordpress.org/projects/wp-plugins/webman-amplifier)
+  Please help us [translate the plugin](https://translate.wordpress.org/projects/wp-plugins/webman-amplifier) into your language. Thank you! :) [_Read more &raquo;_](https://translate.wordpress.org/projects/wp-plugins/webman-amplifier)
 
 ---
 
