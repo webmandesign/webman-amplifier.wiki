@@ -46,29 +46,5 @@ _(Please note that your theme might not support or require all the shortcodes be
 * [Tabs](/webmandesign/webman-amplifier/wiki/Tabs-Shortcode)
 * [Testimonials](/webmandesign/webman-amplifier/wiki/Testimonials-Shortcode)
 * [Toggle](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
-
-### _**Deprecated**_ shortcodes:
-
-* Audio
-* Countdown Timer
-* Dropcap
-* Icon
-* List
-* Marker
-* Pre
-* Price
-* Pricing Table
-* Progress
-* Search Form
-* Separator Heading
-* Slideshow
-* Table
-* Video
-* Widget Area
-
-### Additional _**Visual Composer**_ only related shortcodes:
-
-* Column
-* Image
-* Row
-* Text Block
+* [_**Deprecated** Shortcodes_](/webmandesign/webman-amplifier/wiki/Deprecated-Shortcodes)
+* [_**Visual Composer** Shortcodes_](/webmandesign/webman-amplifier/wiki/Visual-Composer-Shortcodes)
