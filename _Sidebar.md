@@ -12,5 +12,6 @@
 * [Tabs](/webmandesign/webman-amplifier/wiki/Tabs-Shortcode)
 * [Testimonials](/webmandesign/webman-amplifier/wiki/Testimonials-Shortcode)
 * [Toggle](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
-* [**Deprecated** Shortcodes](/webmandesign/webman-amplifier/wiki/Deprecated-Shortcodes)
-* [**Visual Composer** Shortcodes](/webmandesign/webman-amplifier/wiki/Visual-Composer-Shortcodes)
+
+* - [**Deprecated** Shortcodes](/webmandesign/webman-amplifier/wiki/Deprecated-Shortcodes)
+* - [**Visual Composer** Shortcodes](/webmandesign/webman-amplifier/wiki/Visual-Composer-Shortcodes)
