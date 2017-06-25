@@ -12,29 +12,5 @@
 * [Tabs](/webmandesign/webman-amplifier/wiki/Tabs-Shortcode)
 * [Testimonials](/webmandesign/webman-amplifier/wiki/Testimonials-Shortcode)
 * [Toggle](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
-
-### Deprecated:
-
-* Audio
-* Countdown Timer
-* Dropcap
-* Icon
-* List
-* Marker
-* Pre
-* Price
-* Pricing Table
-* Progress
-* Search Form
-* Separator Heading
-* Slideshow
-* Table
-* Video
-* Widget Area
-
-### Visual Composer related:
-
-* Column
-* Image
-* Row
-* Text Block
+* [**Deprecated** Shortcodes](/webmandesign/webman-amplifier/wiki/Deprecated-Shortcodes)
+* [**Visual Composer** Shortcodes](/webmandesign/webman-amplifier/wiki/Visual-Composer-Shortcodes)
