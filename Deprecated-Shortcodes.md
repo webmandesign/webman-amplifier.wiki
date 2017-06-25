@@ -1,5 +1,7 @@
 @todo
 
+These are obsolete shortcodes, easily replaced with custom styles in your WordPress theme, or with a dedicated WordPress plugin.
+
 ---
 
 * Audio
