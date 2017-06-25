@@ -10,7 +10,7 @@ WordPress contains couple of shortcodes out of the box and one of them is a [`[g
 
 <br>
 
-## How to easily set shortcodes?
+## How to use shortcodes easily?
 
 ### Page builder integration
 
