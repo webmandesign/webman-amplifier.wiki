@@ -46,5 +46,5 @@ _(Please note that your theme might not support or require all the shortcodes be
 * [Tabs](/webmandesign/webman-amplifier/wiki/Tabs-Shortcode)
 * [Testimonials](/webmandesign/webman-amplifier/wiki/Testimonials-Shortcode)
 * [Toggle](/webmandesign/webman-amplifier/wiki/Accordion-Shortcode)
-* [_**Deprecated** Shortcodes_](/webmandesign/webman-amplifier/wiki/Deprecated-Shortcodes)
-* [_**Visual Composer** Shortcodes_](/webmandesign/webman-amplifier/wiki/Visual-Composer-Shortcodes)
+* [_**Deprecated** Shortcodes_](/webmandesign/webman-amplifier/wiki/Deprecated-Shortcodes) - Obsolete shortcodes easily replaced with custom styles in a theme, or with a dedicated plugins.
+* [_**Visual Composer** Shortcodes_](/webmandesign/webman-amplifier/wiki/Visual-Composer-Shortcodes) - Works only if your theme is fully compatible with Visual Composer plugin.
