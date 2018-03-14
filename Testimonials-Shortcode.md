@@ -42,7 +42,7 @@ _Please note that **you can omit parameters with empty values** when writing the
 | `order` | _predefined_  | `custom`, `menuasc`, `menudesc`, `name`, `new`, `old` or `random` | Sets the order in which posts display. Default is `new`. The `custom` is synonym for `menuasc`. Also, it is not really recommended to use `random` as it slows down your website performance. |
 | `pagination` | [_boolean_](http://php.net/manual/en/language.types.boolean.php) | `0` (false) or `1` (true) | Whether to display a multi-page navigation ([pagination](https://en.wikipedia.org/wiki/Pagination)). |
 | `scroll` | [_integer_](http://php.net/manual/en/language.types.integer.php) | `0` or `1` or `5000` | Enables horizontal carousel scrolling. `0` stands for disabled, `1` enables manual carousel, `1000` and more enables automatic carousel where the value sets the carousel pause in milliseconds (so, `5000` sets the carousel pause to 5 seconds, for example). Default is `0`. |
-| `testimonial` | [_string_](http://php.net/manual/en/language.types.string.php) | `testimonial-slug` | If specified, a single testimonial of `testimonial-slug` is going to be displayed. |
+| `testimonial` | [_string_](http://php.net/manual/en/language.types.string.php) | `testimonial-slug` | If specified, a single testimonial of `testimonial-slug` is going to be displayed. You may also set this value to a number - a post ID. If you set this parameter, the ones related to multi-item display (such as `columns` or `count`) will be ignored. |
 
 <br>
 
