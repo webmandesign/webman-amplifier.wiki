@@ -1,6 +1,6 @@
 ## Info
 
-Displays list of testimonials.
+Displays list of testimonials.<br>
 You can display testimonials in a carousel.
 
 <br>
