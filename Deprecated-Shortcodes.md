@@ -1,6 +1,4 @@
-@todo
-
-These are obsolete shortcodes, easily replaced with custom styles in your WordPress theme, or with a dedicated WordPress plugin.
+These are obsolete shortcodes, easily replaced with custom styles in your WordPress theme, or with a dedicated WordPress plugin, or with a native WordPress functionality (such as [embeds](https://codex.wordpress.org/Embeds)).
 
 ---
 
